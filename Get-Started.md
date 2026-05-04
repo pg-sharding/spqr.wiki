@@ -1,0 +1,1 @@
+Get Started - https://docs.pg-sharding.tech/welcome/get_started
