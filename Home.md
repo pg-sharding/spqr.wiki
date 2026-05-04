@@ -1,1 +1,1 @@
-Welcome to SPQR https://docs.pg-sharding.tech/welcome
+Welcome to SPQR https://pg-sharding.tech/
