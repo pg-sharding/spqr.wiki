@@ -1,1 +1,1 @@
-Welcome to the spqr wiki!
+Welcome to SPQR https://docs.pg-sharding.tech/welcome
